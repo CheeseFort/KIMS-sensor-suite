@@ -1,0 +1,6 @@
+[submodule "KIMS-evaluation-survey"]
+	path = KIMS-evaluation-survey
+	url = https://github.com/CheeseFort/KIMS-evaluation-survey.git
+[submodule "Lepton"]
+	path = Lepton
+	url = https://github.com/FLIR/Lepton.git
