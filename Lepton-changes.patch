@@ -1,0 +1,177 @@
+diff --git a/Makefile b/Makefile
+index 9fdfa08..c365bbb 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,8 +1,11 @@
+-CROSS_COMPILE ?= arm-linux-gnueabihf-
++CROSS_COMPILE ?= aarch64-linux-gnu-
+ CC=${CROSS_COMPILE}gcc
+ TOPDIR:=$(shell pwd)
+ 
+-export CROSS_COMPILE CC
++# Default flags for user-space applications. Override on the make command
++# line, for example: make CFLAGS="-O0 -g3 -Wall -Wextra".
++CFLAGS ?= -g -O2 -Wall -Wextra
++export CROSS_COMPILE CC CFLAGS
+ 
+ all: lepton_sdk lepton_control lepton_data_collector
+ 
+diff --git a/build-install.sh b/build-install.sh
+new file mode 100755
+index 0000000..143984e
+--- /dev/null
++++ b/build-install.sh
+@@ -0,0 +1,37 @@
++echo "Build kernel module"
++cd "$HOME/Lepton/lepton_module"
++make -C /lib/modules/$(uname -r)/build \
++	M="$HOME/Lepton/lepton_module" \
++	modules
++
++dtc flir-lepton-RPI.dts -o flir-lepton-RPI.dtbo
++
++echo "Build command line programs"
++cd "$HOME/Lepton"
++make
++
++echo "Install kernel module"
++cd ~/Lepton/lepton_module
++sudo mkdir -p /lib/modules/$(uname -r)/extra
++sudo cp lepton.ko /lib/modules/$(uname -r)/extra
++sudo depmod -a
++sudo cp flir-lepton-RPI.dtbo /boot/overlays/
++
++echo "softdep lepton pre: i2c-dev" > /tmp/lepton.conf
++sudo mkdir -p /etc/modprobe.d
++sudo mv /tmp/lepton.conf /etc/modprobe.d/
++
++echo "Adding overlay to config.txt"
++CONFIG="/boot/firmware/config.txt"
++OVERLAY="dtoverlay=flir-lepton-RPI"
++if !(grep -Fxq "$OVERLAY" "$CONFIG"); then
++    if grep -Fxq "[all]" "$CONFIG"; then
++        # Insert the overlay immediately below [all]
++        sudo sed -i '/^\[all\]$/a\'"$OVERLAY" "$CONFIG"
++    else
++        # Append the overlay to the end of the file
++        sudo echo "$OVERLAY" >> "$CONFIG"
++    fi
++fi
++
++echo "Done, reboot needed"
+diff --git a/lepton_control/Makefile b/lepton_control/Makefile
+index 22c14f4..d197670 100644
+--- a/lepton_control/Makefile
++++ b/lepton_control/Makefile
+@@ -1,5 +1,5 @@
+ APPLICATION=vsync_app
+-CFLAGS=-g -O2 -I../lepton_sdk -I. ${EXTRA_CFLAGS}
++CFLAGS += -I../lepton_sdk -I. ${EXTRA_CFLAGS}
+ RPI_CFLAGS=${CFLAGS} -DI2C_DEVICE_FILE=\"/dev/i2c-1\"
+ BBB_CFLAGS=${CFLAGS} -DI2C_DEVICE_FILE=\"/dev/i2c-2\"
+ LDFLAGS=-L../lepton_sdk -llepton_sdk -ldl
+diff --git a/lepton_module/Makefile b/lepton_module/Makefile
+index b449a83..5d1fdfc 100644
+--- a/lepton_module/Makefile
++++ b/lepton_module/Makefile
+@@ -1,7 +1,7 @@
+ KDIR ?= /home/speedy1/work/git_repos/ti-linux-kernel-dev/KERNEL
+ 
+ default:
+-	$(MAKE) ARCH=arm -C $(KDIR) M=$$PWD
++	$(MAKE) ARCH=arm64 -C $(KDIR) M=$$PWD
+ 
+ clean:
+ 	rm -f *.o *.a lepton.ko Module.symvers modules.order
+diff --git a/lepton_module/flir_lepton.c b/lepton_module/flir_lepton.c
+index 1fcd546..085295f 100644
+--- a/lepton_module/flir_lepton.c
++++ b/lepton_module/flir_lepton.c
+@@ -71,8 +71,8 @@ struct lepton_buffer {
+ static int lepton_querycap(struct file *file, void *priv,
+ 			struct v4l2_capability *cap)
+ {
+-	strlcpy(cap->driver, LEPTON_MODULE_NAME, sizeof(cap->driver));
+-	strlcpy(cap->card, "FLIR Lepton", sizeof(cap->driver));
++	strscpy(cap->driver, LEPTON_MODULE_NAME, sizeof(cap->driver));
++	strscpy(cap->card, "FLIR Lepton", sizeof(cap->driver));
+ 	snprintf(cap->bus_info, sizeof(cap->bus_info), "platform:%s", LEPTON_MODULE_NAME);
+ 	return 0;
+ }
+@@ -290,8 +290,8 @@ int lepton_queue_setup(struct vb2_queue *vq,
+ 			return -EINVAL;
+ 		size = sizes[0];
+ 	}
+-	if (vq->num_buffers + *nbuffers < 2)
+-		*nbuffers = 2 - vq->num_buffers;
++	if (vb2_get_num_buffers(vq) + *nbuffers < 2)
++		*nbuffers = 2 - vb2_get_num_buffers(vq);
+ 	*nplanes = 1;
+ 	sizes[0] = size;
+ 	pr_debug("get %d buffers, each holding %d bytes.\n", *nbuffers, sizes[0]);
+@@ -448,6 +448,8 @@ static void lepton_spi_done_callback(void *context)
+ 	 * synced video unexpectedly goes out of sync)
+ 	 */
+ 	if (lep_buf) {
++		/* Report SPI DMA completion time to userspace through V4L2. */
++		lep_buf->buf.timestamp = timespec64_to_ns(&now);
+ 		if (subframe_is_good) {
+ 			vb2_buffer_done(&lep_buf->buf, VB2_BUF_STATE_DONE); 
+ 		}
+@@ -469,10 +471,8 @@ static void lepton_start_transfer(struct lepton *lep, void *rx_buf, dma_addr_t r
+ 	spi_message_init(lep->spi_msg);
+ 	lep->spi_msg->complete = lepton_spi_done_callback;
+ 	lep->spi_msg->context = (void *)lep;
+-	lep->spi_msg->is_dma_mapped = 1;
+ 
+ 	lep->spi_xfer->rx_buf = rx_buf;
+-	lep->spi_xfer->rx_dma = rx_dma;
+ 	lep->spi_xfer->len = rx_len;
+ 	memset(rx_buf, 0, rx_len);
+ 
+@@ -612,7 +612,7 @@ static int lepton_probe(struct spi_device *spi)
+ 	/* V4L2 DMA buffer allocations will use same device that SPI controller
+ 	 * normally uses for DMA mapping
+ 	 */
+-	dma_dev = spi->master->dev.parent;
++	dma_dev = spi->controller->dev.parent;
+ 
+ 	/* lepton struct keeps track of both video and spi-related structs,
+ 	 * and will be available in driver callbacks via private data pointers
+@@ -691,7 +691,7 @@ static int lepton_probe(struct spi_device *spi)
+ 	q->mem_ops = &vb2_dma_contig_memops;
+ 	q->timestamp_flags = V4L2_BUF_FLAG_TIMESTAMP_MONOTONIC;
+ 	q->lock = &lep->mutex;
+-	q->min_buffers_needed = 3;
++	q->min_queued_buffers = 3;
+ 
+ 	ret = vb2_queue_init(q);
+ 	if (ret) {
+@@ -768,15 +768,13 @@ unreg_v4l2_device:
+ 	return ret;
+ }
+ 
+-static int lepton_remove(struct spi_device *spi)
++static void lepton_remove(struct spi_device *spi)
+ {
+     struct lepton *lep = dev_get_drvdata(&spi->dev);
+ 
+ 	/* tear down the things that are not "devm" (device-managed) */
+ 	video_unregister_device(lep->vid_dev);
+ 	v4l2_device_unregister(lep->v4l2_dev);
+-
+-	return 0;
+ }
+ 
+ static struct spi_driver lepton_spi_driver = {
+diff --git a/lepton_sdk/Makefile b/lepton_sdk/Makefile
+index 02b1319..6943a40 100644
+--- a/lepton_sdk/Makefile
++++ b/lepton_sdk/Makefile
+@@ -1,5 +1,5 @@
+ OBJECTS := $(patsubst %.c,%.o,$(wildcard *.c))
+-CFLAGS = -g -O2 -I../lepton_control
++CFLAGS += -I../lepton_control
+ 
+ liblepton_sdk.a: ${OBJECTS}
+ 	${CROSS_COMPILE}ar rcs $@ ${OBJECTS}
