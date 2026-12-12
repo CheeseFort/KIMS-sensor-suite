@@ -1,0 +1,331 @@
+Participant ID,Trial,Stage,Scene ID,Image Type,Image Path,Actual People,Description,Reported People,Confidence,Exposure ms,Response Time ms,Submitted At
+P-04559e6a-4de6-486d-b091-3950edadeda5,1,normal,scene_02,rgb,images/scene_02/rgb/000450_rgb.jpg,3,people behind fire in dark,2,2,,7389,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,2,normal,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,1,1,,7414,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,3,normal,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person simple total darkness,1,4,,5202,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,4,normal,scene_03,rgb,images/scene_03/rgb/000176_rgb.jpg,1,person behind smoke,1,3,,9637,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,5,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,4,,2471,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,6,timed,scene_02,ir,images/scene_02/ir/000304_ir.jpg,3,people behind fire in dark,1,2,1000,3900,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,7,timed,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,3,3,1000,3190,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,8,timed,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person simple  little light,1,4,1000,2327,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,9,timed,scene_04,ir,images/scene_04/ir/000321_ir.jpg,2,people with radar behind smoke,3,3,1000,2566,11/19/2026
+P-04559e6a-4de6-486d-b091-3950edadeda5,10,timed,scene_06,rgb,images/scene_06/rgb/000282_rgb.jpg,1,person simple  little light,2,3,1000,3087,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,1,normal,scene_01,ir,images/scene_01/ir/000125_ir.jpg,1,person behind fire in dark,3,3,,20474,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,2,normal,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person behind fire in dark,3,3,,11790,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,3,normal,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person simple total darkness,1,4,,9888,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,4,normal,scene_04,ir,images/scene_04/ir/000321_ir.jpg,2,people with radar behind smoke,2,2,,15878,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,5,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,2,people with radar behind smoke,2,4,,8152,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,6,timed,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20263.png,3,people behind fire in dark,1,3,1000,3367,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,7,timed,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,3,1000,2933,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,8,timed,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,0,1,1000,5599,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,9,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,1000,17539,11/19/2026
+P-9ca842a0-830a-445a-8aee-538715850ad5,10,timed,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,1,1000,4193,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,1,normal,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,1,2,,20267,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,2,normal,scene_04,ir,images/scene_04/ir/000415_ir.jpg,2,people with radar behind smoke,2,3,,12949,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,3,normal,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20263.png,3,people behind fire in dark,1,4,,9186,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,4,normal,scene_04,rgb,images/scene_04/rgb/000321_rgb.jpg,2,people with radar behind smoke,1,5,,7026,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,5,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,5,,4154,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,6,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,1000,6037,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,7,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20264.png,2,people with radar behind smoke,2,3,1000,4553,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,8,timed,scene_06,ir,images/scene_06/ir/000282_ir.jpg,1,person simple  little light,1,5,1000,2910,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,9,timed,scene_01,ir,images/scene_01/ir/000125_ir.jpg,1,person behind fire in dark,3,4,1000,3323,11/19/2026
+P-217592ca-7b85-4740-87cb-557bae8a6b6c,10,timed,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,1,1000,3336,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,1,normal,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person simple total darkness,1,5,,9769,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,2,normal,scene_04,rgb,images/scene_04/rgb/000138_rgb.jpg,2,people with radar behind smoke,0,3,,24384,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,3,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_419.11.2026.png,1,person behind smoke,0,3,,23750,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,4,normal,scene_04,ir,images/scene_04/ir/000321_ir.jpg,2,people with radar behind smoke,2,4,,13649,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,5,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,5,,6103,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,6,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,3,1000,25768,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,7,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.png,1,person behind fire in dark,3,4,1000,4433,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,8,timed,scene_03,ir,images/scene_03/ir/000226_ir.jpg,1,person behind smoke,1,2,1000,5457,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,9,timed,scene_03,rgb,images/scene_03/rgb/000176_rgb.jpg,1,person behind smoke,0,2,1000,39083,11/19/2026
+P-33906e03-d01b-4951-8b1e-c5673eb9ce1b,10,timed,scene_06,ir,images/scene_06/ir/000282_ir.jpg,1,person simple  little light,1,4,1000,3918,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,1,normal,scene_01,ir,images/scene_01/ir/000125_ir.jpg,1,person behind fire in dark,3,5,,8264,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,2,normal,scene_04,ir,images/scene_04/ir/000321_ir.jpg,2,people with radar behind smoke,2,5,,11397,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,3,normal,scene_06,ir,images/scene_06/ir/000282_ir.jpg,1,person simple  little light,1,5,,11040,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,4,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20263.png,2,people with radar behind smoke,2,5,,5764,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,5,normal,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.20262.png,1,person simple  little light,1,5,,3774,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,6,timed,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,5,1000,6803,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,7,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,2,1,1000,16162,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,8,timed,scene_03,ir,images/scene_03/ir/000226_ir.jpg,1,person behind smoke,0,3,1000,3171,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,9,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.png,1,person behind fire in dark,3,4,1000,3777,11/19/2026
+P-d1af53d3-4867-4daa-b923-a4d712f57222,10,timed,scene_02,rgb,images/scene_02/rgb/000304_rgb.jpg,3,people behind fire in dark,2,1,1000,6765,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,1,normal,scene_08,ir,images/scene_08/ir/ir_000677.jpg,1,person behind illuminated smoke,1,5,,14050,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,2,normal,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,1,2,,13123,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,3,normal,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,5,,10799,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,4,normal,scene_10,ir,images/scene_10/ir/ir_000111.jpg,3,people with phone lights and smoke,3,5,,8864,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,5,normal,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person simple little light,1,5,,9134,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,6,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,1,2,1000,4657,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,7,timed,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,5,1000,4617,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,8,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,3,1000,3993,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,9,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,0,3,1000,3945,11/19/2026
+P-43248585-8d4f-43e9-a891-48423337fd68,10,timed,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,4,1000,3520,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,1,normal,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,3,,16761,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,2,normal,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,4,,15489,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,3,normal,scene_04,rgb,images/scene_04/rgb/000138_rgb.jpg,2,people with radar behind smoke,0,4,,19030,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,4,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,2,4,,6800,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,5,normal,scene_10,rgb,images/scene_10/rgb/rgb_000153.jpg,3,people with phone lights and smoke,1,3,,20098,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,6,timed,scene_01,ir,images/scene_01/ir/000157_ir.jpg,1,person behind fire in dark,4,3,1000,3680,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,7,timed,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,0,1,1000,4267,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,8,timed,scene_08,fusion_01,images/scene_08/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,1,person behind illuminated smoke,1,3,1000,3878,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,9,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,2,1000,2779,11/19/2026
+P-ca3cc13d-d4ab-45ad-b115-df4834701294,10,timed,scene_06,ir,images/scene_06/ir/000282_ir.jpg,1,person simple little light,1,4,1000,2164,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,1,normal,scene_08,rgb,images/scene_08/rgb/rgb_000436.jpg,1,person behind illuminated smoke,1,2,,18251,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,2,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_419.11.2026.jpg,1,person behind smoke,1,2,,22535,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,3,normal,scene_03,ir,images/scene_03/ir/000176_ir.jpg,1,person behind smoke,2,3,,5822,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,4,normal,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,0,3,,13153,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,5,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,2,people with radar behind smoke,2,5,,15039,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,6,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,2,2,1000,4645,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,7,timed,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple little light,1,5,1000,2718,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,8,timed,scene_08,fusion_01,images/scene_08/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind illuminated smoke,1,4,1000,3088,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,9,timed,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple total darkness,1,4,1000,2955,11/19/2026
+P-a8689877-a309-4fa4-bb38-195fcb96b253,10,timed,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,1,2,1000,4264,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,1,normal,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,4,,12731,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,2,normal,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,3,2,,11537,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,3,normal,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind fire in dark,3,5,,15432,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,4,normal,scene_11,rgb,images/scene_11/rgb/rgb_000740.jpg,3,people lying down behind fire,0,1,,10735,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,5,normal,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,0,1,,4978,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,6,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,3,1000,7087,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,7,timed,scene_06,rgb,images/scene_06/rgb/000282_rgb.jpg,1,person simple little light,0,3,1000,4804,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,8,timed,scene_01,ir,images/scene_01/ir/000157_ir.jpg,1,person behind fire in dark,3,4,1000,3855,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,9,timed,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,2,1000,3823,11/19/2026
+P-64770dc4-5eb9-46f1-bd14-8f9b6527cbf3,10,timed,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,1,3,1000,4151,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,1,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,2,people with radar behind smoke,3,2,,16978,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,2,normal,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,4,,4878,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,3,normal,scene_04,rgb,images/scene_04/rgb/000415_rgb.jpg,2,people with radar behind smoke,2,1,,7756,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,4,normal,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,1,1,,5507,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,5,normal,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,1,2,,21219,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,6,timed,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,2,2,1000,6508,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,7,timed,scene_11,rgb,images/scene_11/rgb/rgb_000740.jpg,3,people lying down behind fire,1,1,1000,2330,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,8,timed,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,0,1,1000,2864,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,9,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind fire in dark,3,3,1000,2539,11/19/2026
+P-3530b6f2-692f-41a1-b7f1-787c40022922,10,timed,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,1,1000,1939,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,1,normal,scene_08,fusion_01,images/scene_08/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind illuminated smoke,1,3,,6289,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,2,normal,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,,6033,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,3,normal,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,1,,9288,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,4,normal,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,0,1,,3930,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,5,normal,scene_04,ir,images/scene_04/ir/000138_ir.jpg,2,people with radar behind smoke,2,3,,5304,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,6,timed,scene_08,ir,images/scene_08/ir/ir_000336.jpg,1,person behind illuminated smoke,0,2,1000,24214,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,7,timed,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,2,1000,5335,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,8,timed,scene_08,rgb,images/scene_08/rgb/rgb_000436.jpg,1,person behind illuminated smoke,0,1,1000,1951,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,9,timed,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,0,1,1000,4746,11/19/2026
+P-f86a80a7-284a-49c5-984d-6711848c49ae,10,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,3,1000,3368,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,1,normal,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,2,3,,19738,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,2,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_419.11.2026.jpg,1,person behind smoke,0,4,,10788,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,3,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,5,,3362,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,4,normal,scene_08,ir,images/scene_08/ir/ir_000536.jpg,1,person behind illuminated smoke,1,4,,8471,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,5,normal,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,,12914,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,6,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,0,1,1000,6267,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,7,timed,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,4,1000,2317,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,8,timed,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,1,1000,1788,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,9,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind fire in dark,3,3,1000,3091,11/19/2026
+P-c94c8735-5904-4eaf-9be2-37302eb7a521,10,timed,scene_04,rgb,images/scene_04/rgb/000415_rgb.jpg,2,people with radar behind smoke,0,1,1000,3642,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,1,normal,scene_08,rgb,images/scene_08/rgb/rgb_000577.jpg,1,person behind illuminated smoke,0,2,,25850,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,2,normal,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,0,3,,8186,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,3,normal,scene_04,ir,images/scene_04/ir/000138_ir.jpg,2,people with radar behind smoke,0,4,,6400,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,4,normal,scene_03,rgb,images/scene_03/rgb/000226_rgb.jpg,1,person behind smoke,1,3,,7716,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,5,normal,scene_06,ir,images/scene_06/ir/000282_ir.jpg,1,person simple little light,1,4,,7646,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,6,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind fire in dark,0,4,1000,11461,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,7,timed,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,0,5,1000,13883,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,8,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,3,1000,8055,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,9,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,0,3,1000,3603,11/19/2026
+P-c7cdd231-92e0-4333-a7ce-0f3e9056c64d,10,timed,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,3,1000,9268,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,1,normal,scene_10,rgb,images/scene_10/rgb/rgb_000153.jpg,3,people with phone lights and smoke,1,2,,23990,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,2,normal,scene_03,ir,images/scene_03/ir/000176_ir.jpg,1,person behind smoke,1,5,,8340,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,3,normal,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,5,,4807,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,4,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,5,,2943,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,5,normal,scene_01,ir,images/scene_01/ir/000125_ir.jpg,1,person behind fire in dark,3,5,,6281,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,6,timed,scene_06,rgb,images/scene_06/rgb/000282_rgb.jpg,1,person simple little light,1,1,1000,7925,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,7,timed,scene_02,ir,images/scene_02/ir/000418_ir.jpg,3,people behind fire in dark,1,2,1000,5462,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,8,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,2,people with radar behind smoke,2,3,1000,4648,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,9,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,2,1000,4891,11/19/2026
+P-a6007e02-2812-4578-8200-ee42668db534,10,timed,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,1,1000,2121,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,1,normal,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,5,,10199,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,2,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind smoke,0,5,,6742,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,3,normal,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,2,,7792,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,4,normal,scene_10,ir,images/scene_10/ir/ir_000186.jpg,3,people with phone lights and smoke,2,4,,5863,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,5,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20264.jpg,2,people with radar behind smoke,2,4,,7530,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,6,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,2,5,1000,2997,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,7,timed,scene_11,rgb,images/scene_11/rgb/rgb_000740.jpg,3,people lying down behind fire,0,3,1000,3002,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,8,timed,scene_08,rgb,images/scene_08/rgb/rgb_000577.jpg,1,person behind illuminated smoke,0,3,1000,2712,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,9,timed,scene_03,ir,images/scene_03/ir/000226_ir.jpg,1,person behind smoke,0,2,1000,5313,11/19/2026
+P-7a210273-19e4-4def-b400-c23446e701ce,10,timed,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,0,3,1000,3359,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,1,normal,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,0,3,,20446,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,2,normal,scene_06,rgb,images/scene_06/rgb/000282_rgb.jpg,1,person simple little light,1,3,,22707,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,3,normal,scene_04,rgb,images/scene_04/rgb/000138_rgb.jpg,2,people with radar behind smoke,3,2,,11914,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,4,normal,scene_08,ir,images/scene_08/ir/ir_000677.jpg,1,person behind illuminated smoke,1,4,,16013,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,5,normal,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,1,,8248,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,6,timed,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple total darkness,1,4,1000,9532,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,7,timed,scene_10,ir,images/scene_10/ir/ir_000153.jpg,3,people with phone lights and smoke,3,5,1000,3959,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,8,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,1,1000,4116,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,9,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,5,1000,5376,11/19/2026
+P-65d1b444-fe0d-465a-9567-26890786cf62,10,timed,scene_03,ir,images/scene_03/ir/000226_ir.jpg,1,person behind smoke,3,2,1000,5022,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,1,normal,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,0,1,,15221,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,2,normal,scene_02,rgb,images/scene_02/rgb/000418_rgb.jpg,3,people behind fire in dark,1,1,,14930,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,3,normal,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,1,2,,13390,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,4,normal,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple total darkness,1,4,,5678,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,5,normal,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,1,1,,17207,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,6,timed,scene_08,rgb,images/scene_08/rgb/rgb_000436.jpg,1,person behind illuminated smoke,1,2,1000,4032,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,7,timed,scene_06,rgb,images/scene_06/rgb/000282_rgb.jpg,1,person simple little light,1,2,1000,6940,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,8,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,1,2,1000,10385,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,9,timed,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,4,1000,6952,11/19/2026
+P-4988cf28-d750-4905-8cbd-cd9e650aab71,10,timed,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,2,3,1000,9427,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,1,normal,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind fire in dark,3,3,,17482,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,2,normal,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,1,,4460,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,3,normal,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,2,2,,7604,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,4,normal,scene_01,ir,images/scene_01/ir/000157_ir.jpg,1,person behind fire in dark,3,2,,5001,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,5,normal,scene_09,rgb,images/scene_09/rgb/rgb_000120.jpg,1,person lying down behind fire,0,1,,4451,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,6,timed,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,1,1000,5728,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,7,timed,scene_02,ir,images/scene_02/ir/000450_ir.jpg,3,people behind fire in dark,1,3,1000,4193,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,8,timed,scene_04,ir,images/scene_04/ir/000138_ir.jpg,2,people with radar behind smoke,1,2,1000,22684,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,9,timed,scene_02,rgb,images/scene_02/rgb/000418_rgb.jpg,3,people behind fire in dark,0,1,1000,7020,11/19/2026
+P-4ecb3456-3e87-4501-9238-2871cbf99ae8,10,timed,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,3,1000,2780,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,1,normal,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,2,4,,94045,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,2,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_419.11.2026.jpg,1,person behind smoke,2,2,,16752,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,3,normal,scene_04,rgb,images/scene_04/rgb/000415_rgb.jpg,2,people with radar behind smoke,1,4,,53631,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,4,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,3,people with phone lights and smoke,2,3,,8539,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,5,normal,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,1,1,,8754,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,6,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,2,3,1000,4889,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,7,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,1,2,1000,4139,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,8,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20264.jpg,2,people with radar behind smoke,1,3,1000,5843,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,9,timed,scene_04,ir,images/scene_04/ir/000138_ir.jpg,2,people with radar behind smoke,2,5,1000,2699,11/19/2026
+P-7eebfdc8-6d09-4c28-8538-ada0f2115740,10,timed,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,3,1000,3439,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,1,normal,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,1,2,,25390,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,2,normal,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,3,,10180,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,3,normal,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,0,4,,4793,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,4,normal,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,4,,5455,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,5,normal,scene_03,rgb,images/scene_03/rgb/000176_rgb.jpg,1,person behind smoke,0,3,,8336,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,6,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,3,1000,4829,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,7,timed,scene_02,rgb,images/scene_02/rgb/000418_rgb.jpg,3,people behind fire in dark,0,3,1000,3132,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,8,timed,scene_01,ir,images/scene_01/ir/000157_ir.jpg,1,person behind fire in dark,4,3,1000,3000,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,9,timed,scene_10,rgb,images/scene_10/rgb/rgb_000111.jpg,3,people with phone lights and smoke,1,3,1000,3827,11/19/2026
+P-f5d71ede-5c0c-4068-9487-f306f0df202c,10,timed,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple little light,1,4,1000,2047,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,1,normal,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind smoke,0,5,,12952,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,2,normal,scene_08,rgb,images/scene_08/rgb/rgb_000436.jpg,1,person behind illuminated smoke,0,1,,42391,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,3,normal,scene_05,ir,images/scene_05/ir/000073_ir.jpg,1,person simple total darkness,1,5,,5501,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,4,normal,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,1,1,,8786,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,5,normal,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,2,2,,9993,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,6,timed,scene_10,ir,images/scene_10/ir/ir_000111.jpg,3,people with phone lights and smoke,1,1,1000,7604,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,7,timed,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,1,2,1000,8693,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,8,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,1,1000,4225,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,9,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind fire in dark,2,2,1000,3105,11/19/2026
+P-29a9b747-187b-4601-8de3-4671aa8ea49b,10,timed,scene_10,rgb,images/scene_10/rgb/rgb_000186.jpg,3,people with phone lights and smoke,0,1,1000,3701,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,1,normal,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,1,2,,22474,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,2,normal,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,1,2,,9004,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,3,normal,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,1,,16741,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,4,normal,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple little light,1,5,,13185,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,5,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people with phone lights and smoke,3,4,,7015,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,6,timed,scene_07,ir,images/scene_07/ir/ir_000075.jpg,0,dark fire no people,1,1,1000,7107,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,7,timed,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,4,1000,3674,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,8,timed,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,1,1,1000,7147,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,9,timed,scene_10,ir,images/scene_10/ir/ir_000111.jpg,3,people with phone lights and smoke,3,3,1000,4085,11/19/2026
+P-4dde0eaf-8892-4fb9-a802-0b199f25dabc,10,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,2,people with radar behind smoke,3,3,1000,5715,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,1,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people with phone lights and smoke,3,5,,9899,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,2,normal,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,5,,3646,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,3,normal,scene_10,rgb,images/scene_10/rgb/rgb_000186.jpg,3,people with phone lights and smoke,1,5,,5692,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,4,normal,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,0,5,,19230,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,5,normal,scene_04,ir,images/scene_04/ir/000084_ir.jpg,2,people with radar behind smoke,2,5,,5538,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,6,timed,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,1,2,1000,3500,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,7,timed,scene_02,rgb,images/scene_02/rgb/000450_rgb.jpg,3,people behind fire in dark,0,5,1000,3021,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,8,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,5,1000,3144,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,9,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,5,1000,2825,11/19/2026
+P-1409fbed-26b0-47c4-a794-74ce8d85070f,10,timed,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,3,people behind fire in dark,1,5,1000,2915,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,1,normal,scene_04,ir,images/scene_04/ir/000415_ir.jpg,2,people with radar behind smoke,1,4,,55350,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,2,normal,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple little light,1,4,,14649,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,3,normal,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,0,4,,5659,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,4,normal,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20265.jpg,3,people behind fire in dark,0,4,,45906,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,5,normal,scene_01,ir,images/scene_01/ir/000125_ir.jpg,1,person behind fire in dark,3,4,,7175,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,6,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind fire in dark,0,4,1000,10834,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,7,timed,scene_08,ir,images/scene_08/ir/ir_000336.jpg,1,person behind illuminated smoke,1,4,1000,20926,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,8,timed,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,0,3,1000,10889,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,9,timed,scene_10,ir,images/scene_10/ir/ir_000153.jpg,3,people with phone lights and smoke,1,2,1000,8250,11/19/2026
+P-7f3e351c-e053-48e8-8174-29bc9fd9469b,10,timed,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,0,3,1000,3846,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,1,normal,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,0,2,,7936,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,2,normal,scene_04,rgb,images/scene_04/rgb/000321_rgb.jpg,2,people with radar behind smoke,1,3,,3446,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,3,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,3,people with phone lights and smoke,4,5,,4130,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,4,normal,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind fire in dark,3,4,,4754,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,5,normal,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,3,3,,6686,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,6,timed,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,0,5,1000,17210,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,7,timed,scene_10,rgb,images/scene_10/rgb/rgb_000186.jpg,3,people with phone lights and smoke,0,1,1000,5857,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,8,timed,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,1,1000,2236,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,9,timed,scene_10,ir,images/scene_10/ir/ir_000186.jpg,3,people with phone lights and smoke,2,3,1000,2279,11/19/2026
+P-91cbf19a-cd4a-41ae-82ef-d5eae0a69a18,10,timed,scene_09,rgb,images/scene_09/rgb/rgb_000120.jpg,1,person lying down behind fire,1,2,1000,1784,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,1,normal,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,1,1,,14221,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,2,normal,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,4,,9005,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,3,normal,scene_02,ir,images/scene_02/ir/000304_ir.jpg,3,people behind fire in dark,0,4,,9117,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,4,normal,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,2,,9253,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,5,normal,scene_04,ir,images/scene_04/ir/000084_ir.jpg,2,people with radar behind smoke,2,5,,7010,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,6,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,2,people with radar behind smoke,2,4,1000,5752,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,7,timed,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20265.jpg,3,people behind fire in dark,1,4,1000,5272,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,8,timed,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple total darkness,1,4,1000,10736,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,9,timed,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person behind smoke,0,2,1000,4126,11/19/2026
+P-7360e308-ce2b-4545-8248-f9ccbe5d4700,10,timed,scene_01,fusion_01,images/scene_01/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind fire in dark,4,3,1000,3444,11/19/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,1,normal,scene_09,ir,images/scene_09/ir/ir_000120.jpg,1,person lying down behind fire,0,2,,4367,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,2,normal,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,2,3,,6894,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,3,normal,scene_04,rgb,images/scene_04/rgb/000138_rgb.jpg,2,people with radar behind smoke,1,3,,5531,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,4,normal,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,1,3,,7752,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,5,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.20263.jpg,3,people with phone lights and smoke,4,4,,6972,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,6,timed,scene_03,rgb,images/scene_03/rgb/000226_rgb.jpg,1,person behind smoke,1,2,1000,3100,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,7,timed,scene_06,rgb,images/scene_06/rgb/000532_rgb.jpg,1,person simple little light,1,4,1000,2577,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,8,timed,scene_11,fusion_01,images/scene_11/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people lying down behind fire,0,1,1000,3570,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,9,timed,scene_12,rgb,images/scene_12/rgb/rgb_000192.jpg,0,simple dark no people,0,2,1000,3646,11/20/2026
+P-923102d5-8eed-4b43-8325-dfd2caae37cb,10,timed,scene_08,fusion_01,images/scene_08/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind illuminated smoke,1,4,1000,2322,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,1,normal,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,0,5,,8594,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,2,normal,scene_11,rgb,images/scene_11/rgb/rgb_000740.jpg,3,people lying down behind fire,0,3,,19327,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,3,normal,scene_08,ir,images/scene_08/ir/ir_000336.jpg,1,person behind illuminated smoke,1,5,,10253,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,4,normal,scene_02,rgb,images/scene_02/rgb/000418_rgb.jpg,3,people behind fire in dark,0,3,,9822,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,5,normal,scene_04,ir,images/scene_04/ir/000138_ir.jpg,2,people with radar behind smoke,2,4,,10108,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,6,timed,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,1,2,1000,7783,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,7,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,4,1000,7527,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,8,timed,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,0,5,1000,2934,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,9,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,2,people with radar behind smoke,2,4,1000,2613,11/20/2026
+P-58759501-3f0b-4906-84fb-0c648b97cd85,10,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,3,1000,2394,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,1,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,2,people with radar behind smoke,3,3,,7926,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,2,normal,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,3,,7484,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,3,normal,scene_04,rgb,images/scene_04/rgb/000415_rgb.jpg,2,people with radar behind smoke,0,3,,21220,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,4,normal,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,3,3,,5076,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,5,normal,scene_08,rgb,images/scene_08/rgb/rgb_000336.jpg,1,person behind illuminated smoke,1,3,,3358,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,6,timed,scene_02,ir,images/scene_02/ir/000418_ir.jpg,3,people behind fire in dark,1,3,1000,9157,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,7,timed,scene_04,ir,images/scene_04/ir/000415_ir.jpg,2,people with radar behind smoke,3,3,1000,2123,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,8,timed,scene_01,rgb,images/scene_01/rgb/000157_rgb.jpg,1,person behind fire in dark,0,3,1000,1627,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,9,timed,scene_03,ir,images/scene_03/ir/000176_ir.jpg,1,person behind smoke,1,3,1000,1647,11/20/2026
+P-3fdfd330-db2c-4790-807a-76deccc497e4,10,timed,scene_11,rgb,images/scene_11/rgb/rgb_000740.jpg,3,people lying down behind fire,0,3,1000,2579,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,1,normal,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,0,4,,17777,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,2,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,3,people with phone lights and smoke,3,4,,12739,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,3,normal,scene_02,rgb,images/scene_02/rgb/000304_rgb.jpg,3,people behind fire in dark,0,1,,18831,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,4,normal,scene_06,fusion_01,images/scene_06/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person simple little light,1,5,,8351,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,5,normal,scene_09,rgb,images/scene_09/rgb/rgb_000120.jpg,1,person lying down behind fire,0,1,,9680,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,6,timed,scene_10,rgb,images/scene_10/rgb/rgb_000111.jpg,3,people with phone lights and smoke,1,3,1000,3701,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,7,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,1,3,1000,6789,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,8,timed,scene_08,ir,images/scene_08/ir/ir_000336.jpg,1,person behind illuminated smoke,1,4,1000,39272,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,9,timed,scene_04,rgb,images/scene_04/rgb/000084_rgb.jpg,2,people with radar behind smoke,0,1,1000,1743,11/20/2026
+P-1213eb65-036d-4324-95c7-84e5708a672e,10,timed,scene_08,fusion_01,images/scene_08/fusion_01/Fusion_Replay_screenshot_19.11.20262.jpg,1,person behind illuminated smoke,1,4,1000,15930,11/20/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,1,normal,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,2,people with radar behind smoke,2,3,,41819,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,2,normal,scene_12,ir,images/scene_12/ir/ir_000192.jpg,0,simple dark no people,0,3,,15213,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,3,normal,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20264.jpg,3,people behind fire in dark,1,3,,12295,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,4,normal,scene_01,rgb,images/scene_01/rgb/000125_rgb.jpg,1,person behind fire in dark,0,1,,9262,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,5,normal,scene_10,fusion_01,images/scene_10/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,3,people with phone lights and smoke,3,3,,13428,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,6,timed,scene_03,fusion_01,images/scene_03/fusion_01/Fusion_Replay_screenshot_419.11.2026.jpg,1,person behind smoke,0,2,1000,6592,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,7,timed,scene_12,fusion_01,images/scene_12/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,simple dark no people,1,2,1000,5659,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,8,timed,scene_02,ir,images/scene_02/ir/000304_ir.jpg,3,people behind fire in dark,0,2,1000,4314,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,9,timed,scene_03,ir,images/scene_03/ir/000226_ir.jpg,1,person behind smoke,0,2,1000,7008,11/21/2026
+P-826b4339-0e71-41e4-9801-6dc29dbcf803,10,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,1000,2481,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,1,normal,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,0,3,,8077,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,2,normal,scene_09,rgb,images/scene_09/rgb/rgb_000120.jpg,1,person lying down behind fire,0,3,,8852,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,3,normal,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,4,,7390,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,4,normal,scene_06,ir,images/scene_06/ir/000532_ir.jpg,1,person simple little light,1,5,,4248,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,5,normal,scene_06,rgb,images/scene_06/rgb/000532_rgb.jpg,1,person simple little light,0,1,,5089,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,6,timed,scene_05,fusion_01,images/scene_05/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person simple total darkness,1,5,1000,2638,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,7,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,0,4,1000,2742,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,8,timed,scene_04,ir,images/scene_04/ir/000084_ir.jpg,2,people with radar behind smoke,2,5,1000,2819,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,9,timed,scene_05,rgb,images/scene_05/rgb/000073_rgb.jpg,1,person simple total darkness,0,1,1000,2450,11/21/2026
+P-0b6897e1-63d9-4d79-8ca8-20c9cf7a9efc,10,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,1,1000,2214,11/21/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,1,normal,scene_02,fusion_01,images/scene_02/fusion_01/Fusion_Replay_screenshot_19.11.20264.jpg,3,people behind fire in dark,1,2,,16381,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,2,normal,scene_07,rgb,images/scene_07/rgb/rgb_000075.jpg,0,dark fire no people,0,1,,3920,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,3,normal,scene_02,rgb,images/scene_02/rgb/000418_rgb.jpg,3,people behind fire in dark,0,1,,5625,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,4,normal,scene_10,rgb,images/scene_10/rgb/rgb_000111.jpg,3,people with phone lights and smoke,1,1,,3320,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,5,normal,scene_03,ir,images/scene_03/ir/000236_ir.jpg,1,person behind smoke,2,1,,8843,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,6,timed,scene_04,fusion_01,images/scene_04/fusion_01/Fusion_Replay_screenshot_19.11.20264.jpg,2,people with radar behind smoke,1,2,1000,3679,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,7,timed,scene_07,fusion_01,images/scene_07/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,0,dark fire no people,0,1,1000,2099,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,8,timed,scene_11,ir,images/scene_11/ir/ir_000740.jpg,3,people lying down behind fire,0,2,1000,2749,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,9,timed,scene_02,ir,images/scene_02/ir/000304_ir.jpg,3,people behind fire in dark,1,2,1000,2471,12/6/2026
+P-ff240aff-85dd-44bb-a8f4-83a454755edd,10,timed,scene_09,fusion_01,images/scene_09/fusion_01/Fusion_Replay_screenshot_19.11.2026.jpg,1,person lying down behind fire,0,1,1000,1643,12/6/2026
