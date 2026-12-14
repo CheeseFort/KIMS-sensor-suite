@@ -28,7 +28,7 @@ COMMON_OBJS = config.o capture_clock.o thermal.o fusion.o clearview.o people.o \
 
 CAPTURE_OBJS = $(COMMON_OBJS) main.o cameras.o focus.o \
                radar.o radar_task.o stream.o IMX519.o \
-               display.o gpio.o record.o reset_buttons.o FLIRLepton35.o lepton_vospi_funcs.o
+               display.o gpio.o hw_buttons.o record.o reset_buttons.o FLIRLepton35.o lepton_vospi_funcs.o
 
 REPLAY_OBJS = $(COMMON_OBJS) replay_main.o desktop_recording.o focus_replay.o desktop_display.o
 

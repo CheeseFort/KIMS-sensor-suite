@@ -91,6 +91,13 @@ std::string Radar::findPort() {
       g.gl_pathc > 0)
     port = g.gl_pathv[0];
   globfree(&g);
+  // Fallback: if the XDS110 name isn't listed, use the first USB serial port.
+  if (port.empty()) {
+    glob_t a{};
+    if (glob("/dev/ttyACM*", 0, nullptr, &a) == 0 && a.gl_pathc > 0)
+      port = a.gl_pathv[0];
+    globfree(&a);
+  }
   return port;
 }
 

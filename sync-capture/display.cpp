@@ -19,11 +19,14 @@
 #include <sys/syscall.h>
 #include <unistd.h>
 
+#include <atomic>
 #include <chrono>
+#include <cstdlib>
 #include <condition_variable>
 #include <cstring>
 #include <fstream>
 #include <iostream>
+#include <opencv2/highgui.hpp>
 #include <opencv2/imgproc.hpp>
 #include <thread>
 
@@ -35,6 +38,7 @@ namespace {
 constexpr const char* kSpiDev = "/dev/spidev4.0";
 constexpr int kDcPin = 23;     // GPIO, LCD DC (low = command, high = data)
 constexpr int kResetPin = 18;  // GPIO, LCD RESET (low = reset)
+constexpr int kBacklightPin = 12;  // GPIO, LCD LED (high = backlight on)
 constexpr uint32_t kSpiHz = 62'500'000;
 constexpr uint8_t kMadctl = 0xE8;
 constexpr bool kInvert = false;
@@ -64,7 +68,8 @@ class Lcd {
     size_t b = 0;
     if (f >> b && b >= 64) chunk_ = b;
 
-    if (!dc_.open(kDcPin, true, err) || !rst_.open(kResetPin, true, err))
+    if (!dc_.open(kDcPin, true, err) || !rst_.open(kResetPin, true, err) ||
+        !bl_.open(kBacklightPin, true, err))
       return false;
 
     // Hardware reset, then the ST7796 start-up sequence.
@@ -161,7 +166,7 @@ class Lcd {
 
   int fd_ = -1;
   size_t chunk_ = 4096;
-  GpioOut dc_, rst_;
+  GpioOut dc_, rst_, bl_;
   std::vector<uint8_t> pix_;
 };
 
@@ -177,6 +182,70 @@ cv::Mat fit(const cv::Mat& img) {
 }
 
 }  // namespace
+
+// ---- --window: a copy of the LCD picture in a desktop window ----
+// Over SSH with X11 forwarding (MobaXterm does this by default) the window
+// opens on the laptop. Closing it only stops the copy; the program keeps
+// running. Keys typed in the window work like keys in the terminal.
+namespace {
+std::mutex g_winMx;
+std::condition_variable g_winCv;
+cv::Mat g_winNext;
+std::atomic<bool> g_winOn{false};
+constexpr const char* kWindowName = "Sensor head (LCD view)";
+}  // namespace
+
+void mirrorToWindow(const cv::Mat& screen) {
+  if (!g_winOn) return;
+  {
+    std::lock_guard<std::mutex> lk(g_winMx);
+    g_winNext = screen.clone();
+  }
+  g_winCv.notify_one();
+}
+
+void windowLoop() {
+  if (!std::getenv("DISPLAY")) {
+    std::cout << "Window: no DISPLAY. Connect with X11 forwarding (MobaXterm "
+                 "does this by default, or ssh -X) and try again"
+              << std::endl;
+    return;
+  }
+  try {
+    cv::namedWindow(kWindowName, cv::WINDOW_NORMAL | cv::WINDOW_KEEPRATIO);
+    cv::resizeWindow(kWindowName, 960, 640);
+    g_winOn = true;
+    std::cout << "Window: '" << kWindowName << "' open on " << std::getenv("DISPLAY")
+              << std::endl;
+    while (g_running) {
+      cv::Mat img;
+      {
+        std::unique_lock<std::mutex> lk(g_winMx);
+        g_winCv.wait_for(lk, std::chrono::milliseconds(30),
+                         [] { return !g_winNext.empty() || !g_running; });
+        if (!g_running) break;
+        if (!g_winNext.empty()) {
+          img = std::move(g_winNext);
+          g_winNext.release();
+        }
+      }
+      if (!img.empty()) cv::imshow(kWindowName, img);
+      const int key = cv::waitKey(1);
+      if (key >= 0) handleKeyPress(key & 0xff);
+      if (cv::getWindowProperty(kWindowName, cv::WND_PROP_VISIBLE) < 1.0) {
+        std::cout << "Window: closed (the program keeps running)" << std::endl;
+        break;
+      }
+    }
+  } catch (const cv::Exception& e) {
+    std::cout << "Window: " << e.what() << std::endl;
+  }
+  g_winOn = false;
+  try {
+    cv::destroyAllWindows();
+  } catch (const cv::Exception&) {
+  }
+}
 
 bool lcdOn() { return g_lcdOn; }
 
@@ -218,6 +287,7 @@ void lcdLoop() {
     cv::Mat screen = fit(img);
     drawRecButton(screen);  // REC button, on the LCD only
     lcd.show(screen);
+    mirrorToWindow(screen);  // --window: the same picture on the desktop
   }
   g_lcdOn = false;
   lcd.close();

@@ -6,7 +6,7 @@
 // keys.cpp for the keys.
 //
 // Usage: ./fuse_capture [--port N] [--stream-width N] [--radar-cfg FILE]
-// [--no-radar] [--no-rgb] [--no-ir]
+// [--no-radar] [--no-rgb] [--no-ir] [--window]
 
 #include <arpa/inet.h>
 #include <ifaddrs.h>
@@ -27,6 +27,7 @@
 
 #include "FLIRLepton35.hpp"
 #include "IMX519.hpp"
+#include "reset_buttons.hpp"
 #include "app.hpp"
 #include "lepton_find.hpp"
 #include "sensor_recovery.hpp"
@@ -55,6 +56,8 @@ static bool parseArgs(int argc, char** argv) {
       g_cfg.ir = false;
     else if (a == "--no-radar")
       g_cfg.radar = false;
+    else if (a == "--window")
+      g_cfg.window = true;
     else if (std::filesystem::is_directory(a))
       g_replayDir = a;
     else {
@@ -66,7 +69,9 @@ static bool parseArgs(int argc, char** argv) {
              "iwrl6432_still_far.cfg)\n"
              "  --no-radar          disable radar acquisition\n"
              "  --no-rgb            disable RGB acquisition\n"
-             "  --no-ir             disable thermal acquisition\n";
+             "  --no-ir             disable thermal acquisition\n"
+             "  --window            also show the screen in a window (ssh -X /\n"
+             "                      MobaXterm)\n";
       return false;
     }
   }
@@ -88,10 +93,13 @@ static std::string getLocalIp() {
     if (!inet_ntop(AF_INET, &addr->sin_addr, address, sizeof(address)))
       continue;
 
-    if (std::strncmp(address, "127.", 4) != 0) {
-      ip = address;
-      break;
-    }
+    // Skip 127.x (this Pi only) and 169.254.x (no network yet); prefer Wi-Fi /
+    // Ethernet over anything else (e.g. a USB network).
+    if (std::strncmp(address, "127.", 4) == 0 || std::strncmp(address, "169.254.", 8) == 0)
+      continue;
+    const bool main = std::strncmp(i->ifa_name, "wlan", 4) == 0 || std::strncmp(i->ifa_name, "eth", 3) == 0;
+    if (ip == "Unavailable" || main) ip = address;
+    if (main) break;
   }
 
   freeifaddrs(interfaces);
@@ -100,10 +108,13 @@ static std::string getLocalIp() {
 
 static void statusUpdateLoop() {
   while (g_running) {
-    setStatusText("\nIP: " + getLocalIp());
+    const std::string ip = getLocalIp();
+    setStatusText("\nIP: " + ip);
 
-    // Refresh every 30 seconds.
-    for (int i = 0; i < 30 && g_running; ++i)
+    // Refresh every 30 seconds; every 3 s while there is no network yet (at boot
+    // the program usually starts before Wi-Fi is connected).
+    const int wait = ip == "Unavailable" ? 3 : 30;
+    for (int i = 0; i < wait && g_running; ++i)
       std::this_thread::sleep_for(std::chrono::seconds(1));
   }
 }
@@ -120,6 +131,7 @@ void ThermalLoop() {
       opened = true;
       ResetCameraPairing(CameraSensor::kIr);
       std::clog << "Thermal: streaming from " << device << '\n';
+      LeptonCalibrateSoon();  // fresh shutter calibration for this stream
       camera.run(onIrFrame, g_running, &sensor_recovery::reset_ir);
     } catch (const std::exception& error) {
       std::cerr << "Thermal: " << error.what() << "; retrying in 5 s\n";
@@ -181,13 +193,15 @@ int main(int argc, char** argv) {
   if (g_cfg.ir) irThread = std::thread(ThermalLoop);
   std::thread fusion(LiveFuseLoop);
   std::thread lcd(lcdLoop);  // the picture goes to the LCD only (no website)
-  std::thread touch(touchLoop);  // REC button
+  std::thread window;
+  if (g_cfg.window) window = std::thread(windowLoop);  // copy of the LCD on the desktop
+  std::thread buttons(buttonLoop);  // UP / OK / DOWN push buttons
   std::thread status(statusUpdateLoop);
   std::thread radar;
   if (g_cfg.radar) radar = std::thread(radarMain);
   std::thread keys(keyLoop);
 
-  std::cout << "Keys: w a s d move | + - size | [ ] rotate | o mode | , . "
+  std::cout << "Keys: w a s d move | + - size | [ ] rotate | , . "
                "detail | f j k focus | F focus sweep\n"
                "      r radar boxes | h hide text | p save settings | space "
                "snapshot | q quit\n";
@@ -208,7 +222,8 @@ int main(int argc, char** argv) {
   restoreTerminal();
   fusion.join();
   lcd.join();
-  touch.join();
+  if (window.joinable()) window.join();
+  buttons.join();
   status.join();
   if (radar.joinable()) radar.join();
   if (irThread.joinable()) irThread.join();

@@ -17,7 +17,6 @@
 // boxes.
 
 #include <fcntl.h>
-#include <linux/spi/spidev.h>
 #include <sys/ioctl.h>
 #include <sys/statvfs.h>
 #include <unistd.h>
@@ -50,13 +49,6 @@ constexpr double kMinFreeGB =
     1.0;  // stop recording when the SD card gets this full
 constexpr size_t kMaxQueued = 24;  // frames waiting to be written; more = drop
 
-// Touchscreen (XPT2046 on SPI4, chip select 1). Raw readings at the screen
-// edges (from the touch calibration): x left 636 .. right 3648, y top 3648 ..
-// bottom 428.
-constexpr const char* kTouchDev = "/dev/spidev4.1";
-constexpr int kRawX0 = 636, kRawX1 = 3648, kRawY0 = 3648, kRawY1 = 428;
-constexpr int kPressMin = 300;            // touch pressure that counts as a tap
-const cv::Rect kButton(8, 250, 120, 62);  // REC button on the 480 x 320 screen
 
 // ---- recorder state ----
 // Lock order: session, recording files, then the individual writer queues.
@@ -234,20 +226,6 @@ void stopRecording() {
             << ")" << std::endl;
 }
 
-// ---- touchscreen ----
-
-int touchRead(int fd, uint8_t cmd) {
-  uint8_t tx[3] = {cmd, 0, 0}, rx[3] = {};
-  spi_ioc_transfer t{};
-  t.tx_buf = reinterpret_cast<uintptr_t>(tx);
-  t.rx_buf = reinterpret_cast<uintptr_t>(rx);
-  t.len = 3;
-  t.speed_hz = 1'000'000;
-  t.bits_per_word = 8;
-  if (ioctl(fd, SPI_IOC_MESSAGE(1), &t) < 0) return -1;
-  return ((rx[1] << 8) | rx[2]) >> 3;
-}
-
 }  // namespace
 
 // ---- called from the rest of the program ----
@@ -332,72 +310,30 @@ void recordScreen(const cv::Mat& img) {
   g_vidCv.notify_one();
 }
 
-// Semi-transparent REC button, drawn on the LCD picture only (not in
-// screen.avi).
+// On the LCD picture only (not in screen.avi): the pop-up menu when it is
+// open, otherwise a small blinking REC badge while recording.
 void drawRecButton(cv::Mat& img) {
   if (g_replaying) return;
-  DrawSensorResetButtons(img);
-  const cv::Rect r = kButton & cv::Rect(0, 0, img.cols, img.rows);
-  if (r.area() <= 0) return;
   const bool on = g_rec;
-  cv::Mat roi = img(r), bg(r.size(), img.type(),
-                           on ? cv::Scalar(0, 0, 160) : cv::Scalar(40, 40, 40));
-  cv::addWeighted(bg, 0.55, roi, 0.45, 0.0, roi);
-  cv::rectangle(img, r, cv::Scalar(255, 255, 255), 1, cv::LINE_AA);
-  const cv::Point dot(r.x + 22, r.y + r.height / 2);
-  const bool blink = !on || (MonotonicNs() / 500'000'000LL) % 2 == 0;
-  if (blink) cv::circle(img, dot, 10, cv::Scalar(0, 0, 255), -1, cv::LINE_AA);
-  cv::circle(img, dot, 10, cv::Scalar(255, 255, 255), 1, cv::LINE_AA);
-  char txt[32];
-  if (on) {
-    const int s = int((nowNs() - g_recStartNs) / 1'000'000'000LL);
-    std::snprintf(txt, sizeof(txt), "%d:%02d", s / 60, s % 60);
-  } else {
-    std::snprintf(txt, sizeof(txt), "REC");
-  }
-  cv::putText(img, txt, cv::Point(r.x + 40, r.y + r.height / 2 + 8),
-              cv::FONT_HERSHEY_SIMPLEX, 0.7, cv::Scalar(255, 255, 255), 2,
-              cv::LINE_AA);
-}
-
-// Thread: reads the touchscreen; a tap on the REC button starts / stops
-// recording.
-void touchLoop() {
-  const int fd = open(kTouchDev, O_RDWR | O_CLOEXEC);
-  if (fd < 0) {
-    std::cout << "Touch: " << kTouchDev
-              << " not available (touch controls inactive; use v to record)"
-              << std::endl;
+  const int s = on ? int((nowNs() - g_recStartNs) / 1'000'000'000LL) : 0;
+  if (MenuOpen()) {
+    DrawMenu(img, on, s);
     return;
   }
-  bool down = false;
-  while (g_running) {
-    std::this_thread::sleep_for(
-        std::chrono::milliseconds(120));  // ask for taps ~8 times a second
-    const int z1 = touchRead(fd, 0xB1);
-    const int z2 = touchRead(fd, 0xC1);
-    const bool pressed = z1 > 0 && (z1 + 4095 - z2) > kPressMin && z1 > 30;
-    if (!pressed) {
-      down = false;
-      continue;
-    }
-    if (down) continue;  // one action per tap
-    down = true;
-    const int rx = touchRead(fd, 0xD1), ry = touchRead(fd, 0x91);
-    if (rx < 0 || ry < 0) continue;
-    const int x =
-        480 - (rx - kRawX0) * 480 /
-                  (kRawX1 - kRawX0);  // touch left/right is the other way round
-    const int y = (ry - kRawY0) * 320 / (kRawY1 - kRawY0);
-    if (HandleSensorResetTap({x, y})) continue;
-    if ((kButton - cv::Point(25, 25) + cv::Size(50, 50))
-            .contains(cv::Point(x, y)))  // 25 px extra all round
-      toggleRecording();
-    else
-      std::cout << "Touch at (" << x << ", " << y << "), not on the REC button"
-                << std::endl;
-  }
-  close(fd);
+  if (!on) return;
+  const cv::Rect r = cv::Rect(8, img.rows - 40, 104, 32) &
+                     cv::Rect(0, 0, img.cols, img.rows);
+  if (r.area() <= 0) return;
+  cv::Mat roi = img(r);
+  roi.convertTo(roi, -1, 0.4);
+  const cv::Point dot(r.x + 16, r.y + r.height / 2);
+  if ((MonotonicNs() / 500'000'000LL) % 2 == 0)
+    cv::circle(img, dot, 8, cv::Scalar(0, 0, 255), -1, cv::LINE_AA);
+  char txt[32];
+  std::snprintf(txt, sizeof(txt), "%d:%02d", s / 60, s % 60);
+  cv::putText(img, txt, cv::Point(r.x + 32, r.y + r.height / 2 + 7),
+              cv::FONT_HERSHEY_SIMPLEX, 0.6, cv::Scalar(255, 255, 255), 2,
+              cv::LINE_AA);
 }
 
 void stopRecordingAtExit() {

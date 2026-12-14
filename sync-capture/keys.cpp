@@ -79,9 +79,6 @@ void handleKey(char c) {
     case ']':
       v.angleDeg += 0.5;
       break;
-    case 'o':
-      v.mode = (v.mode + 1) % MODE_COUNT;
-      break;
     case ',':
       v.heat = std::max(0.1, v.heat - 0.1);
       break;

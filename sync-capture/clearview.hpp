@@ -12,6 +12,10 @@
 
 #include <opencv2/core.hpp>
 
+// The heat colours of the clear view (blue = cold ... white = hot), as a colour
+// map for cv::applyColorMap. Used everywhere a thermal picture is shown.
+const cv::Mat& heatPalette();
+
 class ClearView {
  public:
   // rgb: the RGB crop. tempC: the thermal image in deg C, stretched to the same

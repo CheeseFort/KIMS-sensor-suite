@@ -76,6 +76,8 @@ class PeopleTracker {
         0;               // moving slower than walking pace since (0 = moving)
     int64_t moveNs = 0;  // last radar update with moving points (moves the box)
     int64_t walkNs = 0;  // last time it was walking (speed above SLOW)
+    float x0 = 0, y0 = 0;    // where the track started (m)
+    bool travelled = false;  // a radar detection > TRAVEL_M from its start: a person, not a static reflector
     float speed() const { return std::hypot(x(2), x(3)); }
   };
   struct Pt {
@@ -91,11 +93,18 @@ class PeopleTracker {
   bool still(const Track& t, int64_t ns) const;
   bool hasHeat(const Track& t, int64_t ns) const;
   bool visible(const Track& t, int64_t ns) const;
+  // True while thermal frames are arriving. Without them the radar works on
+  // its own: tracks are confirmed and shown from radar points alone.
+  bool thermalLive(int64_t ns) const;
+  int64_t thermalNs_ = 0;  // last thermal frame given to addThermal
 
   std::mutex mx_;
   float radarH_ = 1.0f;
-  std::vector<std::pair<float, float>>
-      fireDirs_;  // directions of fire (tan of bearing, from-to)
+  std::vector<std::pair<float, float>> fireDirs_;
+  float fireRange_ = -1.0f;  // distance to the fire (m), from where it meets the floor
+  bool inFireDir(float x, float y) const;  // a direction the heat camera cannot see through
+  bool radarDecidesFor(const Track& t, int64_t ns) const;
+  bool behindFire(float x, float y) const;  // in the fire's direction, clearly beyond it  // directions of fire (tan of bearing, from-to)
   int64_t lastNs_ = 0;
   int nextId_ = 1;
   std::deque<Pt> recent_;

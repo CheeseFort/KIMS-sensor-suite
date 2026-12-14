@@ -12,6 +12,7 @@
 PeopleTracker g_people;
 std::atomic<int> g_radarState{0};
 std::atomic<uint64_t> g_radarFrames{0};
+std::atomic<bool> g_useRgb{true}, g_useIr{true}, g_useRadar{true};
 
 namespace {
 
@@ -27,6 +28,7 @@ int64_t latest_radar_time = 0;
 }  // namespace
 
 void feedRadarFrame(const RadarFrame& f) {
+  if (!g_useRadar) return;  // switched off in the menu
   RadarFrame rf = f;
   for (auto& p : rf.points)
     p.x = -p.x;  // the radar's left/right is reversed compared with the cameras

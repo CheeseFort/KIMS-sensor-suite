@@ -204,7 +204,7 @@ Fused fuse(const cv::Mat& rgb, const cv::Mat& ir16, const cv::Mat& ir8,
 
     cv::resize(ir8, thermal, outputSize, 0, 0, cv::INTER_LINEAR);
 
-    cv::applyColorMap(thermal, thermalColor, cv::COLORMAP_INFERNO);
+    cv::applyColorMap(thermal, thermalColor, heatPalette());
 
     if (v.mode == THERMAL_ONLY)
       r.image = thermalColor;
@@ -247,6 +247,12 @@ cv::Mat makeDisplay(const Fused& f, const std::string& status) {
 
     cv::drawMarker(disp, cv::Point(cvRound(f.hot.x * s), cvRound(f.hot.y * s)),
                    cv::Scalar(255, 255, 255), cv::MARKER_CROSS, 20, 2);
+  }
+
+  // Extra lines (the IP address), on every view, including thermal or RGB only.
+  {
+    std::lock_guard<std::mutex> lock(g_statusMx);
+    text += g_extraStatus;
   }
 
   std::istringstream lines(text);
@@ -300,7 +306,7 @@ void ShowPartial(const FramePair& pair, ThermalContrast& contrast,
                  int64_t now) {
   Fused f;
   std::string label;
-  const bool radar_on = g_radarState == 2;
+  const bool radar_on = g_radarState == 2 && g_useRadar;
   if (!pair.ir.img.empty()) {
     label = radar_on ? "Thermal + radar" : "Thermal only";
     cv::Mat gray;
@@ -309,7 +315,7 @@ void ShowPartial(const FramePair& pair, ThermalContrast& contrast,
         {g_cfg.streamWidth,
          std::max(1, cvRound(g_cfg.streamWidth * double(pair.ir.img.rows) /
                              pair.ir.img.cols))});
-    cv::applyColorMap(gray, f.image, cv::COLORMAP_INFERNO);
+    cv::applyColorMap(gray, f.image, heatPalette());
     double maximum;
     cv::Point hottest;
     cv::minMaxLoc(pair.ir.img, nullptr, &maximum, nullptr, &hottest);
@@ -331,8 +337,16 @@ void ShowPartial(const FramePair& pair, ThermalContrast& contrast,
     f.image = SensorStatusView(now, radar_on);
   }
   cv::Mat display = makeDisplay(f, label);
-  if (radar_on && !pair.ir.img.empty())
+  if (radar_on && !pair.ir.img.empty()) {
     g_people.render(display, now, kCamHfovDeg, pair.ir.img, g_overlay);
+  } else if (radar_on && !pair.rgb.img.empty()) {
+    // No thermal: radar boxes straight on the RGB picture. The RGB view is
+    // wider than the Lepton's: kRgbW pixels vs 160 thermal pixels x scale.
+    const double tanIr = std::tan(kCamHfovDeg * CV_PI / 360.0);
+    const double rgbHfov =
+        2.0 * std::atan(tanIr * kRgbW / (getView().scale * 160.0)) * 180.0 / CV_PI;
+    g_people.render(display, now, rgbHfov, cv::Mat(), g_overlay);
+  }
   lcdShow(display);
   recordScreen(display);
   if (pair.snapshot) saveSnapshot(f.image, f.rgbCrop, pair.ir.img, now);
@@ -385,6 +399,8 @@ static void RunFusion(bool live) {
         pair.snapshot = g_snapshot.exchange(false);
       }
     }
+    if (!g_useRgb) pair.rgb.img.release();  // switched off in the menu
+    if (!g_useIr) pair.ir.img.release();
     recordPair(pair);  // only while recording
     const int64_t t0 = nowNs();
     if (pair.ir.img.empty() || pair.rgb.img.empty()) {
@@ -392,7 +408,7 @@ static void RunFusion(bool live) {
       continue;
     }
     const ViewSettings v = getView();
-    const bool radarOn = g_radarState == 2;
+    const bool radarOn = g_radarState == 2 && g_useRadar;
 
     // Where the radar's people are in the thermal image.
     std::vector<cv::Rect> moving;
@@ -450,17 +466,11 @@ static void RunFusion(bool live) {
       lastFps = now;
     }
     if (lcdOn() || recording()) {
-      std::string extraStatus;
-      {
-        std::lock_guard<std::mutex> lock(g_statusMx);
-        extraStatus = g_extraStatus;
-      }
       char status[300];
-      std::snprintf(status, sizeof(status), "%.1f fps | %s | %s | %s | %s%s%s",
+      std::snprintf(status, sizeof(status), "%.1f fps | %s | %s | %s | %s",
                     fps, pair.locked ? "in sync" : "syncing",
                     kModeNames[v.mode], focusText(v).c_str(),
-                    radarText(radarFps).c_str(),
-                    extraStatus.empty() ? "" : " | ", extraStatus.c_str());
+                    radarText(radarFps).c_str());
       cv::Mat disp = makeDisplay(f, status);
       if (radarOn) {
         // Side by side: boxes over the RGB half only.

@@ -44,6 +44,7 @@ struct Settings {
   bool radar = true;
   bool rgb = true;
   bool ir = true;
+  bool window = false;  // --window: also show the LCD picture in a desktop window (X11 / MobaXterm)
 
   std::string configDir;
   std::string radarCfg;

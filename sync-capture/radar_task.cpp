@@ -27,6 +27,7 @@ void resetRadarBoard() {
 }
 
 void OnLiveFrame(const RadarFrame& frame) {
+  if (!g_useRadar) return;  // switched off in the menu
   recordRadar(frame);
   feedRadarFrame(frame);
 }

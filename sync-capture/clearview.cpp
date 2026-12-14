@@ -58,6 +58,8 @@ const cv::Mat& palette() {
 
 }  // namespace
 
+const cv::Mat& heatPalette() { return palette(); }
+
 // The RGB image's brightness with the smoke taken out ("dark channel" method):
 // in smoke every pixel is washed toward the smoke colour; the darkest colour
 // channel nearby tells how much, and that amount is removed.

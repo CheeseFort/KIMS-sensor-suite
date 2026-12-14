@@ -69,6 +69,9 @@ extern std::atomic<int> g_viewers;    // browsers connected
 extern std::atomic<int>
     g_radarState;  // 0 off, 1 starting, 2 running, -1 not available
 extern std::atomic<uint64_t> g_radarFrames;
+// Sensors switched on in the LCD menu (all on at start). Off: the sensor keeps
+// running, but its data is not shown, recorded or tracked.
+extern std::atomic<bool> g_useRgb, g_useIr, g_useRadar;
 extern IMX519* g_cam;
 extern PeopleTracker g_people;
 
@@ -155,6 +158,7 @@ void printUrls();
 // display.cpp
 
 void lcdLoop();                    // thread: sends pictures to the LCD
+void windowLoop();                 // thread (--window): copy of the LCD in a desktop window
 void lcdShow(const cv::Mat& img);  // newest picture for the LCD
 bool lcdOn();
 void wakeLcd();
@@ -168,7 +172,7 @@ void recordRadar(
     const RadarFrame& f);  // radar thread (raw frame, radar's own axes)
 void recordScreen(const cv::Mat& img);  // fusion thread: what the screen shows
 void drawRecButton(cv::Mat& img);       // LCD thread
-void touchLoop();                       // thread: touchscreen
+void buttonLoop();                      // thread: UP / OK / DOWN push buttons
 void stopRecordingAtExit();
 void DisableRecordingForReplay();
 enum class ReplayDisplay { kHardware, kDesktop };
